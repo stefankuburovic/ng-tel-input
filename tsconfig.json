@@ -9,7 +9,7 @@
     "noImplicitReturns": true,
     "noFallthroughCasesInSwitch": true,
     "paths": {
-      "@stefankuburovic/ng-tel-input": ["./dist/ng-tel-input"]
+      "ng-phone-input": ["./dist/ng-tel-input"]
     },
     "skipLibCheck": true,
     "isolatedModules": true,

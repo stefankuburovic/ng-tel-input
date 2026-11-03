@@ -1,4 +1,6 @@
-# @stefankuburovic/ng-tel-input
+# ng-phone-input
+
+> Formerly published as `@stefankuburovic/ng-tel-input`. From 1.1.1 on it is published as `ng-phone-input`, with the same code and API: install `ng-phone-input` and change the import path.
 
 A phone number input for Angular forms, built on
 [libphonenumber-js](https://gitlab.com/catamphetamine/libphonenumber-js).
@@ -19,13 +21,13 @@ A phone number input for Angular forms, built on
   What you do not import is left out of your build.
 
 ```sh
-npm install @stefankuburovic/ng-tel-input
+npm install ng-phone-input
 ```
 
 ## Usage
 
 ```ts
-import { TelCountrySelectComponent, TelInputDirective } from '@stefankuburovic/ng-tel-input';
+import { TelCountrySelectComponent, TelInputDirective } from 'ng-phone-input';
 ```
 
 ```html

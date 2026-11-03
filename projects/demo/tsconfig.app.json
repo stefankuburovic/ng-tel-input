@@ -4,7 +4,7 @@
   "compilerOptions": {
     "outDir": "../../out-tsc/demo",
     "paths": {
-      "@stefankuburovic/ng-tel-input": ["../ng-tel-input/src/public-api.ts"]
+      "ng-phone-input": ["../ng-tel-input/src/public-api.ts"]
     }
   },
   "files": ["src/main.ts"]

@@ -9,7 +9,7 @@ import {
   TelCountrySelectComponent,
   TelInputDirective,
   provideTelInput
-} from '@stefankuburovic/ng-tel-input';
+} from 'ng-phone-input';
 import examples from 'libphonenumber-js/mobile/examples';
 import { JsonPipe, registerLocaleData } from '@angular/common';
 import de from '@angular/common/locales/de';
